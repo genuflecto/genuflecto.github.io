@@ -119,7 +119,8 @@
         "package_name": "com.onewelcome.showcaseapp.developer",
         "sha256_cert_fingerprints": [
             "D0:89:A8:92:38:6F:B6:3F:B7:D3:21:AA:87:BF:82:47:6F:26:C4:41:A0:68:08:B5:2E:D9:46:94:94:30:83:83",
-            "29:1A:1A:FB:4F:91:AB:FC:5C:79:40:A9:CC:42:2D:49:F2:6D:36:23:3D:AF:09:44:81:DA:B3:22:C1:FD:6F:52"
+            "29:1A:1A:FB:4F:91:AB:FC:5C:79:40:A9:CC:42:2D:49:F2:6D:36:23:3D:AF:09:44:81:DA:B3:22:C1:FD:6F:52",
+            "27:41:00:87:93:FF:A1:6D:A3:1C:57:6D:6C:45:C1:04:7F:E7:66:33:15:24:39:58:E7:85:C8:ED:1B:A0:11:E7"
         ]
       }
     ]
