@@ -225,7 +225,8 @@
       "namespace": "android_app",
       "package_name": "com.onewelcome.showcaseapp.developer",
       "sha256_cert_fingerprints": [
-        "80:55:B6:66:E3:F7:5D:33:5F:7F:AA:DC:51:15:26:1E:7B:C1:26:55:BE:B1:51:79:71:FD:78:F1:94:E9:46:72"
+        "80:55:B6:66:E3:F7:5D:33:5F:7F:AA:DC:51:15:26:1E:7B:C1:26:55:BE:B1:51:79:71:FD:78:F1:94:E9:46:72",
+        "7A:A8:F0:6B:0A:E3:AA:B8:3A:30:7E:29:68:7E:17:EF:C4:1F:7D:4C:68:9A:73:B3:6D:B6:C3:73:B5:89:98:BE"
       ]
     }
   }
